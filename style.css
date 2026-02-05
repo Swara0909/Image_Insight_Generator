@@ -1,0 +1,113 @@
+/* style.css - Custom styles for Streamlit app */
+
+body {
+    background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+}
+
+.stApp {
+    background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+}
+
+.stButton>button {
+    background: linear-gradient(90deg, #6366f1 0%, #60a5fa 100%);
+    color: white;
+    border-radius: 12px;
+    padding: 0.75em 2.5em;
+    font-size: 1.1em;
+    font-weight: 700;
+    border: none;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    box-shadow: 0 2px 8px #6366f133;
+    transition: background 0.2s, box-shadow 0.2s;
+}
+.stButton>button:hover {
+    background: linear-gradient(90deg, #4338ca 0%, #2563eb 100%);
+    color: #fff;
+    box-shadow: 0 4px 16px #6366f155;
+}
+.stDownloadButton>button {
+    background: linear-gradient(90deg, #10b981 0%, #34d399 100%);
+    color: white;
+    border-radius: 12px;
+    padding: 0.75em 2.5em;
+    font-size: 1.1em;
+    font-weight: 700;
+    border: none;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    box-shadow: 0 2px 8px #10b98133;
+    transition: background 0.2s, box-shadow 0.2s;
+}
+.stDownloadButton>button:hover {
+    background: linear-gradient(90deg, #059669 0%, #10b981 100%);
+    color: #fff;
+    box-shadow: 0 4px 16px #10b98155;
+}
+.stTextInput>div>div>input {
+    border-radius: 10px;
+    border: 1.5px solid #6366f1;
+    padding: 0.7em;
+    font-size: 1.05em;
+    background: #f1f5f9;
+}
+.stFileUploader>div>div {
+    border-radius: 10px;
+    border: 2px dashed #6366f1;
+    background: #f1f5f9;
+    padding: 1.2em;
+}
+.stSpinner {
+    color: #6366f1 !important;
+}
+.stSubheader, .stMarkdown h4, .stMarkdown h3, .stMarkdown h2 {
+    color: #4338ca;
+    font-weight: 700;
+}
+.stMarkdown h1 {
+    color: #1e293b;
+    font-weight: 800;
+}
+.stAlert.success {
+    background: linear-gradient(90deg, #d1fae5 0%, #a7f3d0 100%);
+    color: #065f46;
+    border-radius: 10px;
+    font-size: 1.1em;
+}
+.stAlert.info {
+    background: linear-gradient(90deg, #dbeafe 0%, #a5b4fc 100%);
+    color: #1e40af;
+    border-radius: 10px;
+    font-size: 1.1em;
+}
+.stAlert.warning {
+    background: linear-gradient(90deg, #fef3c7 0%, #fde68a 100%);
+    color: #92400e;
+    border-radius: 10px;
+    font-size: 1.1em;
+}
+.stAlert.error {
+    background: linear-gradient(90deg, #fee2e2 0%, #fecaca 100%);
+    color: #991b1b;
+    border-radius: 10px;
+    font-size: 1.1em;
+}
+.image-preview-box {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px #6366f122;
+    padding: 2em 1em 1em 1em;
+    margin-bottom: 1.5em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 320px;
+    min-width: 260px;
+}
+.image-preview-box img {
+    border-radius: 12px;
+    box-shadow: 0 2px 12px #6366f122;
+    margin-bottom: 0.5em;
+    max-width: 90%;
+    max-height: 250px;
+}
